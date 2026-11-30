@@ -1,0 +1,203 @@
+{
+  "generatedBy": "frozen-in-flames-studio v1.3.0 src/audio/ambisonics.ts (TypeScript, unmodified)",
+  "rows": [
+    {
+      "azimuth": 0,
+      "elevation": 0,
+      "encode": {
+        "w": 0.7071067811865476,
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "stereo": {
+        "left": 0.9330127018922194,
+        "right": 0.9330127018922194
+      },
+      "binaural": {
+        "leftGain": 0.7113091308703499,
+        "rightGain": 0.7113091308703499,
+        "leftDelaySec": 0,
+        "rightDelaySec": 0,
+        "leftShelfDb": 0,
+        "rightShelfDb": 0
+      }
+    },
+    {
+      "azimuth": 90,
+      "elevation": 0,
+      "encode": {
+        "w": 0.7071067811865476,
+        "x": 6.123233995736766e-17,
+        "y": 1,
+        "z": 0
+      },
+      "stereo": {
+        "left": 0.7500000000000001,
+        "right": 0.2500000000000001
+      },
+      "binaural": {
+        "leftGain": 0.953153893518325,
+        "rightGain": 0.04684610648167514,
+        "leftDelaySec": 0,
+        "rightDelaySec": 0.0007,
+        "leftShelfDb": 6,
+        "rightShelfDb": -6
+      }
+    },
+    {
+      "azimuth": -90,
+      "elevation": 0,
+      "encode": {
+        "w": 0.7071067811865476,
+        "x": 6.123233995736766e-17,
+        "y": -1,
+        "z": 0
+      },
+      "stereo": {
+        "left": 0.2500000000000001,
+        "right": 0.7500000000000001
+      },
+      "binaural": {
+        "leftGain": 0.04684610648167514,
+        "rightGain": 0.953153893518325,
+        "leftDelaySec": 0.0007,
+        "rightDelaySec": 0,
+        "leftShelfDb": -6,
+        "rightShelfDb": 6
+      }
+    },
+    {
+      "azimuth": 180,
+      "elevation": 0,
+      "encode": {
+        "w": 0.7071067811865476,
+        "x": -1,
+        "y": 1.2246467991473532e-16,
+        "z": 0
+      },
+      "stereo": {
+        "left": 0.06698729810778078,
+        "right": 0.06698729810778073
+      },
+      "binaural": {
+        "leftGain": 0.2886908691296504,
+        "rightGain": 0.2886908691296503,
+        "leftDelaySec": 0,
+        "rightDelaySec": 8.572527594031472e-20,
+        "leftShelfDb": 7.347880794884119e-16,
+        "rightShelfDb": -7.347880794884119e-16
+      }
+    },
+    {
+      "azimuth": 30,
+      "elevation": 0,
+      "encode": {
+        "w": 0.7071067811865476,
+        "x": 0.8660254037844387,
+        "y": 0.49999999999999994,
+        "z": 0
+      },
+      "stereo": {
+        "left": 1.0000000000000002,
+        "right": 0.7500000000000002
+      },
+      "binaural": {
+        "leftGain": 0.909576022144496,
+        "rightGain": 0.4564221286261711,
+        "leftDelaySec": 0,
+        "rightDelaySec": 0.00034999999999999994,
+        "leftShelfDb": 2.9999999999999996,
+        "rightShelfDb": -2.9999999999999996
+      }
+    },
+    {
+      "azimuth": 45,
+      "elevation": 20,
+      "encode": {
+        "w": 0.7071067811865476,
+        "x": 0.6644630243886748,
+        "y": 0.6644630243886747,
+        "z": 0.3420201433256687
+      },
+      "stereo": {
+        "left": 0.9538366855951845,
+        "right": 0.6216051734008472
+      },
+      "binaural": {
+        "leftGain": 0.9415111107797447,
+        "rightGain": 0.33930309757836535,
+        "leftDelaySec": 0,
+        "rightDelaySec": 0.0004949747468305832,
+        "leftShelfDb": 4.242640687119285,
+        "rightShelfDb": -4.242640687119285
+      }
+    },
+    {
+      "azimuth": -120,
+      "elevation": -30,
+      "encode": {
+        "w": 0.7071067811865476,
+        "x": -0.4330127018922192,
+        "y": -0.7500000000000001,
+        "z": -0.49999999999999994
+      },
+      "stereo": {
+        "left": 0.12500000000000017,
+        "right": 0.5000000000000002
+      },
+      "binaural": {
+        "leftGain": 0.06863504216858968,
+        "rightGain": 0.7483658824460773,
+        "leftDelaySec": 0.0006062177826491071,
+        "rightDelaySec": 0,
+        "leftShelfDb": -5.196152422706632,
+        "rightShelfDb": 5.196152422706632
+      }
+    },
+    {
+      "azimuth": 0,
+      "elevation": 90,
+      "encode": {
+        "w": 0.7071067811865476,
+        "x": 6.123233995736766e-17,
+        "y": 0,
+        "z": 1
+      },
+      "stereo": {
+        "left": 0.5000000000000001,
+        "right": 0.5000000000000001
+      },
+      "binaural": {
+        "leftGain": 0.5000000000000001,
+        "rightGain": 0.5000000000000001,
+        "leftDelaySec": 0,
+        "rightDelaySec": 0,
+        "leftShelfDb": 0,
+        "rightShelfDb": 0
+      }
+    },
+    {
+      "azimuth": 200,
+      "elevation": 120,
+      "encode": {
+        "w": 0.7071067811865476,
+        "x": -5.753957801139251e-17,
+        "y": -2.0942693688384968e-17,
+        "z": 1
+      },
+      "stereo": {
+        "left": 0.5000000000000001,
+        "right": 0.5000000000000001
+      },
+      "binaural": {
+        "leftGain": 0.5000000000000001,
+        "rightGain": 0.5000000000000001,
+        "leftDelaySec": 0.0002394141003279682,
+        "rightDelaySec": 0,
+        "leftShelfDb": -2.0521208599540133,
+        "rightShelfDb": 2.0521208599540133
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "fixture": "reference-clamp",
+  "generatedBy": "frozen-in-flames-studio v1.3.0 src/audio/wavegrid.ts (TypeScript, unmodified)",
+  "spec": {
+    "size": 96,
+    "courant": 0.99,
+    "damping": 0.002,
+    "boundary": "reflective",
+    "sampleRate": 48000,
+    "seconds": 0.1,
+    "excitation": {
+      "kind": "impulse",
+      "x": 30,
+      "y": 48,
+      "amplitude": 1,
+      "radius": 2
+    },
+    "probes": [
+      {
+        "x": 48,
+        "y": 48
+      },
+      {
+        "x": 70,
+        "y": 30
+      }
+    ]
+  },
+  "appliedCourant": 0.706399674405361,
+  "courantClamped": true,
+  "steps": 4800,
+  "probes": [
+    {
+      "x": 48,
+      "y": 48,
+      "onset": 20,
+      "peak": 0.049701593816280365
+    },
+    {
+      "x": 70,
+      "y": 30,
+      "onset": 57,
+      "peak": 0.034313831478357315
+    }
+  ]
+}
